@@ -1,0 +1,9 @@
+Zone,timestamp,predicted_orders,Available_Drivers,Extra_Drivers_Required
+GK2,2025-09-16 18:00:00,12,9,3
+GK2,2025-09-16 19:00:00,14,9,5
+Sector 135,2025-09-16 18:00:00,5,6,0
+Sector 135,2025-09-16 19:00:00,6,6,0
+Shahdara,2025-09-16 18:00:00,8,7,1
+Shahdara,2025-09-16 19:00:00,7,7,0
+DLF Phase 1,2025-09-16 18:00:00,10,8,2
+DLF Phase 1,2025-09-16 19:00:00,9,8,1
